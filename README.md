@@ -1,4 +1,4 @@
-# cipher_solver
+# cipher_solver & morse_translator
 
 A modular, standard-library-only CLI tool (`cipher_solver.py` and standalone Windows `cipher_solver.exe`) that searches multi-step encoding and cipher chains using beam search and English/structural scoring[cite: 5].
 
